@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "cowsay": "^1.6.0",
+    "vitest": "^3.2.4"
+  },
+  "type": "module",
+  "name": "week03-npmplustesting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ninaschulz16-a11y/Week03-NPMplustesting.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ninaschulz16-a11y/Week03-NPMplustesting/issues"
+  },
+  "homepage": "https://github.com/ninaschulz16-a11y/Week03-NPMplustesting#readme"
+}
